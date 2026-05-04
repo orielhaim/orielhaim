@@ -17,8 +17,6 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
 ## `> whoami`
 
 ```js
@@ -29,9 +27,7 @@ const oriel = {
 };
 ```
 
-I code like it's the 90s - pushing boundaries out of pure curiosity, not because someone told me it makes more money. I like making things that weren't supposed to work together suddenly click. Small problems bore me. I like big things. Very much.
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+I code like it's the 90s. pushing boundaries out of pure curiosity, not because someone told me it makes more money. I like making things that weren't supposed to work together suddenly click. Small problems bore me.
 
 ## `> ls projects/`
 
@@ -39,7 +35,7 @@ I code like it's the 90s - pushing boundaries out of pure curiosity, not because
 <tr>
 <td width="50%" valign="top">
 
-### ✦ [Storyteller](https://github.com/orielhaim/storyteller)
+### [Storyteller](https://github.com/orielhaim/storyteller)
 A full desktop writing studio for authors - world building, interactive timelines, flip-book preview, multi-format export. Because writers deserve better than Word.
 
 `React` `Electron` `TypeScript` `Desktop`
@@ -47,7 +43,7 @@ A full desktop writing studio for authors - world building, interactive timeline
 </td>
 <td width="50%" valign="top">
 
-### ✦ [Bloop](https://github.com/orielhaim/bloop)
+### [Bloop](https://github.com/orielhaim/bloop)
 A p2p encrypted phone system where the server literally cannot know who's calling whom. No accounts, no passwords - just cryptography doing its job.
 
 `React` `WebRTC` `Nostr` `Capacitor`
@@ -57,7 +53,7 @@ A p2p encrypted phone system where the server literally cannot know who's callin
 <tr>
 <td width="50%" valign="top">
 
-### ✦ [Zed](https://github.com/orielhaim/zedbot)
+### [Zed](https://github.com/orielhaim/zedbot)
 A digital entity built from multiple collaborating systems - perception, decision, action, memory - all operating independently. Not a chatbot. An autonomous, evolving being.
 
 `AI` `ML` `Future`
@@ -65,7 +61,7 @@ A digital entity built from multiple collaborating systems - perception, decisio
 </td>
 <td width="50%" valign="top">
 
-### ✦ [Siren](https://siren.co.il)
+### [Siren](https://siren.co.il)
 Real-time rocket alert infrastructure for Israel. Live alerts, historical data, statistical analysis - a free, distributed API serving thousands of users and developers.
 
 `API` `Real-time` `Infrastructure`
@@ -75,34 +71,39 @@ Real-time rocket alert infrastructure for Israel. Live alerts, historical data, 
 </table>
 
 <div align="center">
-<sub>More at <a href="https://github.com/orielhaim?tab=repositories">github.com/orielhaim</a> - I keep shipping.</sub>
+<sub>More at <a href="https://github.com/orielhaim?tab=repositories">github.com/orielhaim</a></sub>
 </div>
 
 <!-- DIVIDER -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
 ## `> cat stack.txt`
 
 <div align="center">
 
-**daily drivers**
+**Daily Drivers**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**also fluent in**
+**Also fluent in**
 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-</div>
+**Occasionally shipping with**
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+
+</div>
 
 ## `> git log --oneline --graph`
 
@@ -119,8 +120,6 @@ Real-time rocket alert infrastructure for Israel. Live alerts, historical data, 
 </a>
 
 </div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
