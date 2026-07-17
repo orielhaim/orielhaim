@@ -21,7 +21,6 @@
 
 ```js
 const oriel = {
-    location: "Israel",
     focus: ["Full Stack Development", "Open Source"],
     goal: "Building the end of humanity. Maybe"
 };
@@ -35,36 +34,36 @@ I code like it's the 90s. pushing boundaries out of pure curiosity, not because 
 <tr>
 <td width="50%" valign="top">
 
-### [Storyteller](https://github.com/orielhaim/storyteller)
-A full desktop writing studio for authors - world building, interactive timelines, flip-book preview, multi-format export. Because writers deserve better than Word.
+### [Tunnet](https://github.com/tunnetio/Tunnet)
+A fully open-source networking platform. encrypted mesh, public tunnels, identity-based SSH, file transfer, and a self-hostable control plane. One identity system, one policy engine, everything you need to connect your machines.
 
-`React` `Electron` `TypeScript` `Desktop`
+`Rust` `Bun` `QUIC` `P2P` `Networking`
 
 </td>
 <td width="50%" valign="top">
 
-### [Bloop](https://github.com/orielhaim/bloop)
-A p2p encrypted phone system where the server literally cannot know who's calling whom. No accounts, no passwords - just cryptography doing its job.
+### [Siren](https://siren.co.il)
+A nationwide real-time alert infrastructure. Live alerts, historical data, statistical analysis. distributed API serving thousands of users and developers.
 
-`React` `WebRTC` `Nostr` `Capacitor`
+`API` `Real-time` `Infrastructure`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Zed](https://github.com/orielhaim/zedbot)
-A digital entity built from multiple collaborating systems - perception, decision, action, memory - all operating independently. Not a chatbot. An autonomous, evolving being.
+### [TSZIG](https://github.com/orielhaim/tszig)
+An experimental compiler that transforms TypeScript into readable Zig code. Classes, generics, multi-file compilation. exploring what a TS-to-Zig workflow could actually look like.
 
-`AI` `ML` `Future`
+`TypeScript` `Zig` `Compiler`
 
 </td>
 <td width="50%" valign="top">
 
-### [Siren](https://siren.co.il)
-Real-time rocket alert infrastructure for Israel. Live alerts, historical data, statistical analysis - a free, distributed API serving thousands of users and developers.
+### [SMXP](https://github.com/orielhaim/SMXP)
+A modern messaging protocol designed to replace email from scratch. Conversations as primitives, edit/delete, real-time SSE delivery, encrypted attachments, delegation - no SMTP, no MIME, just clean HTTP+JSON.
 
-`API` `Real-time` `Infrastructure`
+`Protocol` `Bun` `Federation` `Messaging`
 
 </td>
 </tr>
@@ -147,4 +146,4 @@ Real-time rocket alert infrastructure for Israel. Live alerts, historical data, 
 </div>
 
 <!-- FOOTER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=120&section=footer" width="100%" />.
