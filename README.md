@@ -73,34 +73,37 @@ A modern messaging protocol designed to replace email from scratch. Conversation
 <sub>More at <a href="https://github.com/orielhaim?tab=repositories">github.com/orielhaim</a></sub>
 </div>
 
-<!-- DIVIDER -->
 ## `> cat stack.txt`
 
 <div align="center">
 
-**Daily Drivers**
+### Languages & runtimes
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Rust](https://shieldcn.dev/badge/Rust?variant=branded&brand=rust)
+![TypeScript](https://shieldcn.dev/badge/TypeScript?variant=branded&brand=typescript)
+![Bun](https://shieldcn.dev/badge/Bun?variant=branded&brand=bun)
+![Python](https://shieldcn.dev/badge/Python?variant=branded&brand=python)
 
-**Also fluent in**
+### Web
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![React](https://shieldcn.dev/badge/React?variant=branded&brand=react)
+![Svelte](https://shieldcn.dev/badge/Svelte?variant=branded&brand=svelte)
+![Next.js](https://shieldcn.dev/badge/Next.js?variant=branded&brand=nextdotjs)
+![Tailwind CSS](https://shieldcn.dev/badge/Tailwind_CSS?variant=branded&brand=tailwindcss)
 
-**Occasionally shipping with**
+### Backend & data
 
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+![Elysia](https://shieldcn.dev/badge/Elysia?variant=branded&brand=elysia)
+![Hono](https://shieldcn.dev/badge/Hono?variant=branded&brand=hono)
+![Drizzle ORM](https://shieldcn.dev/badge/Drizzle_ORM?variant=branded&brand=drizzle)
+![Better Auth](https://shieldcn.dev/badge/Better_Auth?variant=branded&brand=betterauth)
+![PostgreSQL](https://shieldcn.dev/badge/PostgreSQL?variant=branded&brand=postgresql)
+![Redis](https://shieldcn.dev/badge/Redis?variant=branded&brand=redis)
+
+### Systems & tooling
+
+![Docker](https://shieldcn.dev/badge/Docker?variant=branded&brand=docker)
+![Biome](https://shieldcn.dev/badge/Biome?variant=branded&brand=biome)
 
 </div>
 
@@ -110,12 +113,6 @@ A modern messaging protocol designed to replace email from scratch. Conversation
 
 <a href="https://github.com/orielhaim">
   <img src="https://streak-stats.demolab.com?user=orielhaim&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" />
-</a>
-
-<br/>
-
-<a href="https://github.com/orielhaim">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=orielhaim&theme=github-compact&hide_border=true&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=58a6ff&area=true&area_color=1f6feb" width="95%"/>
 </a>
 
 </div>
@@ -135,13 +132,6 @@ A modern messaging protocol designed to replace email from scratch. Conversation
   <br/>
   Open source isn't charity. It's enlightened self-interest, and I'm very enlightened.
 </samp>
-
-<!-- SNAKE -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orielhaim/orielhaim/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orielhaim/orielhaim/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/orielhaim/orielhaim/output/github-snake-dark.svg" width="100%" />
-</picture>
 
 </div>
 
